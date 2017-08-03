@@ -9,5 +9,5 @@ The minimum requirements to run the quick start are:
 * A java-based project management software like [Maven](https://maven.apache.org/) or [Gradle](http://gradle.org/)
 
 ## Quick Start
-* [Wiki](docs/wiki/en_Home.md)
-* [Wiki-中文](docs/wiki/cn_Home.md)
+* [Wiki](okurl/blob/master/docs/wiki/en_Home.md)
+* [Wiki-中文](okurl/blob/master/docs/wiki/cn_Home.md)
