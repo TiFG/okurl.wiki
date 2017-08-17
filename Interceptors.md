@@ -29,9 +29,7 @@ Register an application interceptor by calling addInterceptor() on OkURLClient.B
             .addInterceptor(new LoggingInterceptor())
             .build();
 
-    @Test
-    @Ignore
-    public void testInterceptor() throws IOException {
+    public void run() throws IOException {
 
         Request request = new Request.Builder()
                 .url("https://www.baidu.com/")
