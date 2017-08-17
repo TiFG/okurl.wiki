@@ -1,12 +1,19 @@
-# Home
+## Overview
+An HTTP client for Android and Java applications. It is built on top of the Java URLConnection API, which it aims to simplify.
 
-## Dependencies
+## Download
+Download the latest JAR or grab via Maven:
 ```
 <dependency>
     <groupId>com.mindflow</groupId>
     <artifactId>okurl</artifactId>
     <version>0.1.0</version>
 </dependency>
+```
+
+or Gradle:
+```
+compile 'com.mindflow:okurl:0.1.0'
 ```
 
 ## Quick Start
